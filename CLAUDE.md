@@ -26,16 +26,7 @@ Life topics (finance, health, training) stay out of this repo.
 
 ## How case studies are written
 - Every case study lives in its use-case folder's README.md, under "## Case study".
-- Open with a one-line headline that leads with the business outcome and its KPI (e.g. "Cut lead research from 4 hours to 10 minutes per account").
-- Then, always in this order:
-  1. **Problem:** the GTM pain, in one or two sentences a non-technical reader gets.
-  2. **Build:** what I built, the tools, and the key steps. Link the skill or plugin.
-  3. **Result:** quantified with business KPIs where possible (pipeline, conversion rate, cost per lead, hours saved, revenue). Show before/after.
-  4. **Lesson:** what I learned and what I'd do differently.
-- Length: a 3-minute read, so it can be shared on social media as is.
-- Say which reader it helps most (see "Who this repo is for") and write for them.
-- Company names: see safety rule 4.
-- Never invent results. If there's no proof yet, write "Result: pending".
+- Write them with the write-case-study skill (skills/write-case-study/SKILL.md). Structure, length, readers and checks live there.
 
 ## Naming rules
 - Use-case folders: two-digit number + kebab-case, e.g. `use-cases/02-geo-audit-ai-visibility/`. Next use case takes the next free number.
