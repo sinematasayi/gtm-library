@@ -22,6 +22,7 @@ The list grows and changes as I build.
 | 03 | [AI-search battlecard](use-cases/03-ai-search-battlecard/) | What AI tells buyers about you vs. competitors, turned into talk tracks | not started |
 | 04 | [Sales enablement](use-cases/04-sales-enablement/) | Battlecards turned into talk tracks, objection handling and onboarding | not started |
 | 05 | [Outbound agent](use-cases/05-outbound-agent/) | Find accounts, spot signals, draft personal outreach | not started |
+| 06 | [AI content team](use-cases/06-ai-content-team/) | Four skills that take an idea from a messy note to publish-ready copy, in your voice | built |
 
 Sneak peek into what's to come (feel free to let me know if you'd want to see something specific): conversion pages, AI ads, conversational marketing, GEO off-site, SEO data, attribution, automation backbone.
 
