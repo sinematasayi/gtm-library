@@ -1,6 +1,6 @@
 ---
 name: write-case-study
-description: Turn build notes into a case study about a GTM or AI build: BLUF, context (problem, build, after), optional how to expand, and lesson. Platform-agnostic; a platform version comes after, with edit-draft-copy. Use when you want to write up a use case, a build, or results as a case study.
+description: Turn raw material in any form (voice-to-text dump, messy notes, build notes) into a case study about a GTM or AI build, structured as BLUF, context (problem, build, after), optional how to expand, and lesson. Platform-agnostic; a platform version comes after, with edit-draft-copy. Use whenever you ask for a case study or a write-up of a build or its results, even from a voice note.
 ---
 
 # Write a case study
