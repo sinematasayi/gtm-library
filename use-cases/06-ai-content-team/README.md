@@ -27,11 +27,6 @@ If you market a brand alone, or with a small team, you can build the same thing.
 | Creation | [write-how-to-guide](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/write-how-to-guide) | Claude writes a full step-by-step guide to a format I defined: structure, length and voice. I add the facts only I have, and approve. |
 | Creation | [write-case-study](../../skills/write-case-study/) | Claude turns my build notes into a case study in a fixed structure I set, like this one. It asks for missing facts and never invents numbers. |
 
-Three choices made it work:
-- **One brand file.** Voice, audience, topics and off-limits live in one file. Every skill reads it. When my brand changes, I change one file, not four skills.
-- **Hub and spoke.** Each piece has one approved master copy. Every platform version is adapted from it, never from another platform's version, so facts can't drift.
-- **Visible edits.** When Claude adds a line I didn't write, it marks it `[ADDED]`. When a gap needs my own words, it marks `[YOUR WORDS]`. Nothing ships until every marker is resolved.
-
 The tools: Claude and Claude Code to build and run the skills, Git and GitHub to version them. My working setup and my brand file stay in a private repo. The public versions are anonymised releases anyone can install.
 
 **After.** Result: pending. What I'll measure over the next month: time from idea to approved post, posts published per week, and how many lines I rewrite after Claude's edit. What has changed already: no piece starts from a blank page, no platform version is written from scratch, and I no longer re-explain my brand in every chat.
