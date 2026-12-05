@@ -42,6 +42,13 @@ The tools: Claude and Claude Code to build and run the skills, Git and GitHub to
 - **Scale it:** add one platform file per channel (format, length, what works there). The skills read the file for the platform in play.
 - **Maintain it:** review the brand file when your positioning changes. The skills themselves rarely need edits.
 
+**What's next.** This is version one, and it grows as I do. Ideas on the list:
+- **Editing beyond copy:** visuals and video, so a piece leaves the system ready to post.
+- **Distribution:** scheduling posts based on my content strategy.
+- **One plugin:** bundling the skills so they install in one step.
+
+Got an idea for what this team needs next? Tell me: hello@sinematasayi.com.
+
 ### Lesson
 
 **What I learned:** give each part of the system one job. One skill per job, one file for the brand, one master copy per piece. Every time two things shared a job, they drifted apart. I started with a separate skill just for adapting content to platforms. I dropped it once edit-draft-copy's adapt mode covered the same job with fewer moving parts.
