@@ -1,14 +1,14 @@
 # 06 · AI content team
 
-**Goal:** Build my own AI content team: four skills that take an idea from a messy note to publish-ready copy on any platform, in my voice, with one brand file as the source of truth.
+**Goal:** Build my own AI content team via four skills that accelerate the from messy ideation to producing an publish-ready creative (e.g. captions, post, guide, case study) in my voice, with one brand file as the source of truth.
 
 **Status:** built
 
 ## Case study
 
-### I built my own AI content team from four skills and one brand file
+### I built my own AI content team to accelerate time from ideation to publish
 
-I now take an idea from a voice note to publish-ready copy without a blank page and without a copywriter. Four Claude skills do the work. Each has one job, and they all read the same brand file. Time saved per post: Result: pending (see After).
+I now take a raw idea from a voice note to publish-ready copy without a blank page and without a copywriter. Get started with these 4 Claude skills to do the work. Each has one job, and they all read the same brand file. Time saved per post: Result: pending (see After).
 
 If you market a brand alone, or with a small team, you can build the same thing. The skills are public and free to install.
 
@@ -46,7 +46,7 @@ The tools: Claude and Claude Code to build and run the skills, Git and GitHub to
 
 **What I learned:** give each part of the system one job. One skill per job, one file for the brand, one master copy per piece. Every time two things shared a job, they drifted apart. I started with a separate skill just for adapting content to platforms. I dropped it once edit-draft-copy's adapt mode covered the same job with fewer moving parts.
 
-**What I'd do differently:** [YOUR WORDS: what you'd change if you built it again]
+**What I'd do differently:** Define the creative process clearly not only in "the steps" and what the skills need to do, but instead define their collaboration. For example, do they work in a sequence? If so, what is the desired results before passing onto the next stage stage of the creative process? Define a clear "handshake". Or, make the skills more modular, so that you can use them independently as every idea you have may have different maturities. 
 
 ## Skill / plugin
 - [sort-raw-ideas](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/sort-raw-ideas)
