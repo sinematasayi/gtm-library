@@ -1,6 +1,6 @@
 # 06 · AI content team
 
-**Goal:** Build my own AI content team via four skills that accelerate the path from messy ideas to a publish-ready creative (e.g. a caption, post, guide or case study) in my voice, with one brand file as the source of truth.
+**Goal:** Build my own AI content team via a set of skills that accelerate the path from messy ideas to a publish-ready creative (e.g. a caption, post, guide or case study) in my voice, with one brand file as the source of truth.
 
 **Status:** built
 
@@ -8,7 +8,7 @@
 
 ### I built my own AI content team to accelerate time from ideation to publish
 
-I now take a raw idea from a voice note to publish-ready copy without a blank page and without a copywriter. Four Claude skills do the work. Each has one job, and they all read the same brand file. Time saved per post: pending (see After).
+I now take a raw idea from a voice note to publish-ready copy without a blank page and without a copywriter. A set of Claude skills covers the ideation and content production. Each has one job, and they all read the same brand file. What used to take me 3 to 5 hours per idea now takes minutes (see After).
 
 If you market a brand alone, or with a small team, you can build the same thing. The skills are public and free to install.
 
@@ -18,7 +18,9 @@ If you market a brand alone, or with a small team, you can build the same thing.
 
 **Problem.** I had ideas everywhere: voice notes, half-written posts, things I built and never wrote up. Every piece started from scratch. Every platform needed its own version. And every time I asked an AI chat for help, I had to explain my brand, my audience and my tone again. The results sounded generic, and checking them took almost as long as writing.
 
-**Build.** I built four skills. A skill is a short instruction file (`SKILL.md`) that teaches Claude one job; it loads only when that job comes up. I grouped them by creative stage, but each one works on its own, so I can start wherever the idea is:
+**Build.** Everything about my brand lives in one brand file: my voice, who I write for, my content pillars and what's off-limits. Every skill reads it before it does anything. If you don't have a brand file yet, the skill asks you a few questions first.
+
+I started out with four skills. A skill is a short instruction file (`SKILL.md`) that teaches Claude one job; it loads only when that job comes up. I grouped them by creative stage, but each one works on its own, so I can start wherever the idea is:
 
 | Stage | Skill | What it does |
 |---|---|---|
@@ -27,13 +29,15 @@ If you market a brand alone, or with a small team, you can build the same thing.
 | Creation | [write-how-to-guide](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/write-how-to-guide) | Claude writes a full step-by-step guide to a format I defined: structure, length and voice. I add the facts only I have, and approve. |
 | Creation | [write-case-study](../../skills/write-case-study/) | Claude turns my build notes into a case study in a fixed structure I set, like this one. It asks for missing facts and never invents numbers. |
 
-The tools: Claude and Claude Code to build and run the skills, Git and GitHub to version them. My working setup and my brand file stay in a private repo. The public versions are anonymised releases anyone can install.
+Light correction is the default. For most pieces I write the words and Claude only corrects them. I review everything, so every piece stays mine. For guides and case studies I defined what good looks like, and Claude writes to that format.
 
-**After.** Result: pending. What I'll measure over the next month: time from idea to approved post, posts published per week, and how many lines I rewrite after Claude's edit. What has changed already: no piece starts from a blank page, no platform version is written from scratch, and I no longer re-explain my brand in every chat.
+The tools: Claude and Claude Code to build the skills, Git and GitHub to version them. Day to day, my skills run in Claude for strategy and direction, while ChatGPT does the heavy lifting on text and images. My working setup and my brand file stay in a private repo. The public versions are anonymised releases anyone can install.
+
+**After.** Before, one idea could take 3 to 5 hours: structuring my unstructured thoughts, aligning them with my content pillars, drafting the copy and building a posting schedule. It cost time, and my creativity suffered too. Now it takes minutes, and I can work through up to 9 ideas a day. The scheduling can even be automated. What I'll keep tracking: posts published per week, and how many lines I rewrite after Claude's edit. What has changed already: no piece starts from a blank page, no platform version is written from scratch, and I no longer re-explain my brand in every chat.
 
 ### How to further expand
 
-- **Replicate it:** install the four skills, then write a short brand file: who you write for, your 2–4 topics, your tone in three words, where you post and what's off-limits. No brand file yet? Each skill asks these questions the first time.
+- **Replicate it:** install the skills, then write a short brand file: who you write for, your 2–4 topics, your tone in three words, where you post and what's off-limits.
 - **Scale it:** add one platform file per channel (format, length, what works there). The skills read the file for the platform in play.
 - **Maintain it:** review the brand file when your positioning changes. The skills themselves rarely need edits.
 
