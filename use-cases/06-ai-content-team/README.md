@@ -35,24 +35,18 @@ The tools: Claude and Claude Code to build the skills, Git and GitHub to version
 
 **After.** Before, one idea could take 3 to 5 hours: structuring my unstructured thoughts, aligning them with my content pillars, drafting the copy and building a posting schedule. It cost time, and my creativity suffered too. Now it takes minutes, and I can work through up to 9 ideas a day. The scheduling can even be automated. What I'll keep tracking: posts published per week, and how many lines I rewrite after Claude's edit. What has changed already: no piece starts from a blank page, no platform version is written from scratch, and I no longer re-explain my brand in every chat.
 
-### How to further expand
+### Build your own
 
-- **Replicate it:** install the skills, then write a short brand file: who you write for, your 2–4 topics, your tone in three words, where you post and what's off-limits.
-- **Scale it:** add one platform file per channel (format, length, what works there). The skills read the file for the platform in play.
+- **Replicate it:** install the skills, then (if you haven't already) write a short brand file: who you write for, your 2–4 topics, your tone in three words, where you post and what's off-limits. Add one platform file per channel (format, length, what works there), and the skills read the file for the platform you need.
 - **Maintain it:** review the brand file when your positioning changes. The skills themselves rarely need edits.
-
-**What's next.** This is version one, and it grows as I do. Ideas on the list:
-- **Editing beyond copy:** visuals and video, so a piece leaves the system ready to post.
-- **Distribution:** scheduling posts based on my content strategy.
-- **One plugin:** bundling the skills so they install in one step.
-
-Got an idea for what this team needs next? Tell me: hello@sinematasayi.com.
 
 ### Lesson
 
 **What I learned:** give each part of the system one job. One skill per job, one file for the brand, one master copy per piece. Every time two things shared a job, they drifted apart. I started with a separate skill just for adapting content to platforms. I dropped it once edit-draft-copy could turn a finished piece into a platform version itself, with fewer moving parts.
 
-**What I'd do differently:** Define the creative process clearly not only in "the steps" and what the skills need to do, but also in how they work together. For example, do they work in a sequence? If so, what is the desired result before passing on to the next stage of the creative process? Define a clear "handshake". Or, make the skills more modular, so that you can use them independently as every idea you have may have different maturities. 
+**What I'd do differently:** Define the creative process clearly not only in "the steps" and what the skills need to do, but also in how they work together. For example, do they work in a sequence? If so, what is the desired result before passing on to the next stage of the creative process? Define a clear "handshake". Or, make the skills more modular, so that you can use them independently as every idea you have may have different maturities.
+
+Next, I'll build more skills along the process, for visual direction and editing.
 
 ## Skill / plugin
 - [sort-raw-ideas](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/sort-raw-ideas)
