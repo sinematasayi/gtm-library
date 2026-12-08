@@ -1,6 +1,6 @@
 # Post: Hallucination test — Nov 2026
 
-**Case study:** [Hallucination test](README.md#case-study)
+**Case study:** [I tried to stump Claude with five questions](case-study-hallucination-test.md)
 
 ---
 
@@ -16,4 +16,4 @@ Most of what kept Claude honest was a few lines in my settings. I've put them in
 
 ---
 
-**First comment:** My settings and the full case study: https://github.com/sinematasayi/gtm-library/tree/main/use-cases/00-foundation#case-study
+**First comment:** My settings and the full case study: https://github.com/sinematasayi/gtm-library/blob/main/use-cases/00-foundation/case-study-hallucination-test.md
