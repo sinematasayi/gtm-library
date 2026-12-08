@@ -10,7 +10,6 @@ My public portfolio of GTM engineering use cases: case studies, skills, plugins,
 
 ## Who this repo is for
 Write every use case so these readers can take something away:
-- **Non-technical learners:** step-by-step guides to prompting, GitHub and tool setup, using the same builds as examples.
 - **Technical builders:** skills, plugins and setups they can install, read and adapt.
 - **GTM professionals:** working systems for pipeline, enablement and outbound, and how to build them with AI.
 - **Marketing professionals:** how to get a brand found and recommended in AI answers (GEO), and how to measure it.
