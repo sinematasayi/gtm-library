@@ -4,18 +4,10 @@
 
 **Status:** in progress
 
-## Case study
-- [I tried to stump Claude with five questions](case-study-hallucination-test.md): a hallucination test, with my Claude settings to copy
+## What's here
 
-## Skill / plugin
-
-## One-page pitch
-
-## Post
-- [Hallucination test — Nov 2026](post-hallucination-test.md): I tried to make Claude lie. It mostly didn't.
-
-## Article
-- [I tried to make Claude lie. It mostly didn't.](article-hallucination-test.md): the LinkedIn article version of the case study
-
-## Guides
-- [How to install a Claude Code skill from GitHub](how-to-install-a-skill-from-github.md): a step-by-step guide for beginners, for any public skill
+| Theme | Case study | Post | Article | Guide |
+|---|---|---|---|---|
+| How LLMs work | [Hallucination test](case-study-hallucination-test.md) | [LinkedIn post](post-hallucination-test.md) | [LinkedIn article](article-hallucination-test.md) | – |
+| Skills and plugins | – | – | – | [How to install a Claude Code skill from GitHub](how-to-install-a-skill-from-github.md) |
+| Website v1 | – | – | – | – |

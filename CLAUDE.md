@@ -24,8 +24,9 @@ Life topics (finance, health, training) stay out of this repo.
 4. Case studies use "Target company" instead of the real name until I say it's pitched.
 
 ## How case studies are written
-- A case study lives in its use-case folder's README.md, under "## Case study", when the use case is one build. When a use case has several pieces (e.g. 00-foundation), each case study gets its own file, `case-study-<topic>.md`, linked from the README under "## Case study".
-- Every published platform copy sits next to it, word for word, e.g. `post-<topic>.md`, linked under "## Post".
+- A case study lives in its use-case folder's README.md, under "## Case study", when the use case is one build.
+- When a use case has several pieces (e.g. 00-foundation), each piece gets its own file: `case-study-<topic>.md`, `post-<topic>.md`, `article-<topic>.md`, guides by their title. The README lists them in one "What's here" table: first column the theme, then Case study, Post, Article, Guide, with "–" where a piece doesn't exist yet.
+- Every published platform copy is saved word for word, next to its case study.
 - Write them with the write-case-study skill (skills/write-case-study/SKILL.md). Structure, length, readers and checks live there.
 
 ## Naming rules
