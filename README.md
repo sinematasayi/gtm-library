@@ -16,7 +16,7 @@ The list grows and changes as I build.
 
 | # | Use case | What it does | Status |
 |---|---|---|---|
-| 00 | [Foundation](use-cases/00-foundation/) | Repo, skills basics, website | in progress |
+| 00 | [Foundation](use-cases/00-foundation/) | How AI works, skills, building your own website | in progress |
 | 01 | [GTM Hub](use-cases/01-gtm-hub/) | One company-context file every skill reads from | not started |
 | 02 | [GEO audit & AI visibility](use-cases/02-geo-audit-ai-visibility/) | What AI says about a brand, and a 90-day plan to fix it | not started |
 | 03 | [AI-search battlecard](use-cases/03-ai-search-battlecard/) | What AI tells buyers about you vs. competitors, turned into talk tracks | not started |
