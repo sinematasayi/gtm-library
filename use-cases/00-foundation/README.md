@@ -14,5 +14,8 @@
 ## Post
 - [Hallucination test — Nov 2026](post-hallucination-test.md): I tried to make Claude lie. It mostly didn't.
 
+## Article
+- [I tried to make Claude lie. It mostly didn't.](article-hallucination-test.md): the LinkedIn article version of the case study
+
 ## Guides
 - [How to install a Claude Code skill from GitHub](how-to-install-a-skill-from-github.md): a step-by-step guide for beginners, for any public skill
