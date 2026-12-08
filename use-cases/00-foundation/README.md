@@ -62,7 +62,7 @@ Next, I want to build a fact-check skill around citations.
 ## One-page pitch
 
 ## Post
-- [Hallucination test — Nov 2026](post-hallucination-test.md): I tried to stump Claude with five questions it couldn't know the answers to
+- [Hallucination test — Nov 2026](post-hallucination-test.md): I tried to make Claude lie. It mostly didn't.
 
 ## Guides
 - [How to install a Claude Code skill from GitHub](how-to-install-a-skill-from-github.md): a step-by-step guide for beginners, for any public skill

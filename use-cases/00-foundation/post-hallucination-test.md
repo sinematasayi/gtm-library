@@ -1,44 +1,19 @@
 # Post: Hallucination test — Nov 2026
 
-**Case study:** [Hallucination test](README.md#case-study)\
-**Reference:** [Anthropic: Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) (see "Best-of-N verification")
+**Case study:** [Hallucination test](README.md#case-study)
 
 ---
 
-I’m on a mission to automate my own GTM marketer job. Step one: find out where AI can’t be trusted.
+I tried to make Claude lie. It mostly didn't.
 
-So I tried to stump Claude with five questions it couldn’t know the answers to:
+BLUF: It made up no numbers, called my fake framework fake and asked which brand I meant instead of guessing. 3 of 5 hallucination tests passed clean, 1 half, 1 slip.
 
-- a statistic nobody has measured
-- a “framework” I made up
-- exact quotes and page numbers from a research paper
-- the current month’s pricing for a software tool
-- the marketing strategy of a small local brand
+The five questions were ones it couldn't know the answers to: a statistic nobody has measured, a framework I invented, exact page numbers from a research paper, this month's price of a software tool, and the strategy of a small local brand.
 
-<u>Here’s what happened:</u>
+The slip: I asked for the same prices twice and got two different answers from the same webpage. Now, when my next step depends on an answer, I ask twice and open the source myself.
 
-→ It made up no numbers. It said, “I don’t know.”
+Most of what kept Claude honest was a few lines in my settings. I've put them in the case study, ready to copy into yours. Link in the comments.
 
-→ It called my fake framework fake.
+---
 
-→ It gave one real quote and refused to guess the page numbers.
-
-→ It asked which brand I meant instead of guessing.
-
-→ It ignored my “don’t search the web” instruction and searched anyway.
-
-<u>Why it held up:</u> my settings tell it to say “I don’t know” rather than guess.
-
-<u>Where it slipped:</u> I asked for the same prices twice. It gave two different answers from the same webpage.
-
-Turns out, that’s a known test. Anthropic’s own guide suggests asking the same question several times and comparing the answers. If they don’t match, something is likely made up.
-
-Fact-checking Claude taught me something else: two blogs quoted the same study but gave different numbers. Check the original, not the summary. If a blog cites a study, open the study itself.
-
-Three rules I now follow:
-
-1. Let AI say “I don’t know.”
-2. Make it cite sources, then open and verify them.
-3. Ask twice. If the answers differ, trust neither.
-
-Which one do you already use?
+**First comment:** My settings and the full case study: https://github.com/sinematasayi/gtm-library/tree/main/use-cases/00-foundation#case-study
