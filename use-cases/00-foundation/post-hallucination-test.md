@@ -1,6 +1,6 @@
 # Post: Hallucination test — Nov 2026
 
-**Source note:** [Hallucination test](hallucination-test.md)\
+**Case study:** [Hallucination test](README.md#case-study)\
 **Reference:** [Anthropic: Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) (see "Best-of-N verification")
 
 ---
