@@ -1,6 +1,6 @@
 # Post: My first website with Claude Code — Dec 2026 (draft)
 
-**Site:** [sinematasayi.com](https://sinematasayi.com) · **Code:** [sinematasayi.github.io on GitHub](https://github.com/sinematasayi/sinematasayi.github.io)
+**Guide:** [How to build your own website with Claude Code](how-to-build-your-own-website-with-claude-code.md) · **Site:** [sinematasayi.com](https://sinematasayi.com) · **Code:** [sinematasayi.github.io on GitHub](https://github.com/sinematasayi/sinematasayi.github.io)
 
 ---
 
@@ -22,4 +22,4 @@ I've written up how I did it, step by step, so you can build your own. Link in t
 
 ---
 
-**First comment:** How to build your own website with Claude Code, step by step: [guide link, added once it's live]. The site is live at sinematasayi.com, and the full code is open on GitHub: https://github.com/sinematasayi/sinematasayi.github.io
+**First comment:** How to build your own website with Claude Code, step by step: https://github.com/sinematasayi/gtm-library/blob/main/use-cases/00-foundation/how-to-build-your-own-website-with-claude-code.md The site is live at sinematasayi.com, and the full code is open on GitHub: https://github.com/sinematasayi/sinematasayi.github.io
