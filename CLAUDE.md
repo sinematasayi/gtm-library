@@ -24,11 +24,11 @@ Life topics (finance, health, training) stay out of this repo.
 4. Case studies use "Target company" instead of the real name until I say it's pitched.
 
 ## How case studies are written
-- A case study lives in its use-case folder's README.md, under "## Case study", when the use case is one build.
-- When a use case has several reader-facing pieces (a case study and a guide, say), each gets its own file: `case-study-<topic>.md`, guides by their title. The README lists them in one "What's here" table: first column the theme, then Case study, Guide, with "–" where a piece doesn't exist yet.
+- Every case study is its own file in the use-case folder: `case-study.md`, or `case-study-<topic>.md` when the use case has more than one. Guides are named by their title.
+- The use case's README.md is the front page, not the story: what the use case is, what's inside (skills and plugins with install links, guides) and a link to the case study. It never holds the case study text. When there are several pieces, it lists them in one "What's here" table: first column the theme, then Case study, Guide, with "–" where a piece doesn't exist yet.
 - Only what readers use lives here. Posts and other platform copies are saved in my private claude-coach repo, under `content/`.
 - Beginner guides (Set up, Work smarter) live in ai-with-sinem. Only GTM and GEO guides go here.
-- Write them with the write-case-study skill (skills/write-case-study/SKILL.md). Structure, length, readers and checks live there.
+- Write them with my private create-case-study skill (claude-coach). Structure, length, readers and checks live there.
 
 ## Naming rules
 - Use-case folders: two-digit number + kebab-case, e.g. `use-cases/02-geo-audit-ai-visibility/`. Next use case takes the next free number.
