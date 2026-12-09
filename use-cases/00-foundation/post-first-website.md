@@ -1,4 +1,4 @@
-# Post: My first website with Claude Code (draft)
+# Post: My first website with Claude Code
 
 **Guide:** [8 prompts from empty folder to live website](how-to-build-your-own-website-with-claude-code.md) · **Site:** [sinematasayi.com](https://sinematasayi.com) · **Code:** [sinematasayi.github.io on GitHub](https://github.com/sinematasayi/sinematasayi.github.io)
 
