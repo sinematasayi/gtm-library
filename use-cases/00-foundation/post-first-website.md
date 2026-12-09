@@ -1,12 +1,12 @@
 # Post: My first website with Claude Code — Dec 2026 (draft)
 
-**Guide:** [How to build your own website with Claude Code](how-to-build-your-own-website-with-claude-code.md) · **Site:** [sinematasayi.com](https://sinematasayi.com) · **Code:** [sinematasayi.github.io on GitHub](https://github.com/sinematasayi/sinematasayi.github.io)
+**Guide:** [8 prompts from empty folder to live website](how-to-build-your-own-website-with-claude-code.md) · **Site:** [sinematasayi.com](https://sinematasayi.com) · **Code:** [sinematasayi.github.io on GitHub](https://github.com/sinematasayi/sinematasayi.github.io)
 
 ---
 
 I built my own website with Claude Code. I had never written a line of CSS (the code that gives a web page its look: colours, fonts, layout).
 
-BLUF: Two days from an empty repo to a live site. Plain HTML and CSS, free hosting on GitHub Pages, no website builder. It scores 99–100 on Google's Lighthouse check (a tool that rates on speed, accessibility and how easy it is for search engines to read).
+BLUF: Three days from an empty repo to a live site. Plain HTML and CSS, free hosting on GitHub Pages, no website builder. It scores 99–100 on Google's Lighthouse check (a tool that rates on speed, accessibility and how easy it is for search engines to read).
 
 I could have used Squarespace, Wix, Lovable or Base44 (amazing tools, I've played with them). But I wanted to understand what it actually takes to build a website. And I wanted no dependencies: no subscription, no platform I can't leave.
 

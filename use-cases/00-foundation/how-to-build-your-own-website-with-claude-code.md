@@ -1,169 +1,153 @@
-# How to build your own website with Claude Code
-
-A step-by-step guide for beginners. You don't need to know how to code. By the end you'll have a one-page website in plain HTML and CSS, hosted free on GitHub Pages, on your own domain.
-
-This is how I built [sinematasayi.com](https://sinematasayi.com). The full code is open on [GitHub](https://github.com/sinematasayi/sinematasayi.github.io).
-
-**What you need:**
-- A free [GitHub](https://github.com) account
-- [Claude Code](https://claude.com/claude-code) and Git on your computer
-- A brand file: a short document about who you are, your voice, colours and fonts. No brand file yet? Make one first with Brand Guide 101 [link, added once it's public]. It takes about 10 minutes.
-- Optional: your own domain. I bought mine on [Cloudflare](https://www.cloudflare.com/products/registrar/). It sells domains at cost, with no markup on the first year or on renewals, so there are no discount deals either. A .com costs about $10–11 a year. Check the current price before you buy.
-
-**Time:** about a day if you move fast. I took two to three days, because I read and approved every step.
-
-**How to use this guide:** replace everything in `CAPITALS` with your own values. HTML is the content of a web page. CSS is the code that gives it its look: colours, fonts, layout. You won't write either yourself. Claude does, and explains it as it goes.
-
+---
+title: "8 prompts from empty folder to live website"
+level: Set up
+for: Non-technical people who want their own website, without a website builder
+date: 2026-12-09
+verified: 2026-12-09
 ---
 
-## Step 1. Create the repository
+# 8 prompts from empty folder to live website
 
-A repository ("repo") is a project folder that GitHub keeps a copy of. Your website will live in one.
+**I give:** 8 prompts that take Claude Code from an empty folder to a live website.
+**You get:** a fast, mobile-friendly site on your own domain that you own, understand and can change yourself.
 
-1. On GitHub, click **New repository**.
-2. Name it `USERNAME.github.io`, where `USERNAME` is your GitHub username. This exact name tells GitHub it's a website.
-3. Set it to **Public** (free GitHub Pages needs a public repo) and tick **Add a README file**.
-4. Download it to your computer. In a terminal:
+Most AI-built websites look the same: default fonts, a purple gradient, filler text. These 8 prompts get you one that looks like yours, and that you can still change next year. I built [sinematasayi.com](https://sinematasayi.com) this way in three days, and it scores 99–100 on Google's Lighthouse check. The full code is open on [GitHub](https://github.com/sinematasayi/sinematasayi.github.io). You don't need to know how to code: Claude explains every term in plain words as you go.
 
-```bash
-git clone https://github.com/USERNAME/USERNAME.github.io.git
+## Why this works
+
+Claude builds what you describe. Describe it vaguely and you get the average of every website it has seen. So these prompts make Claude plan before it builds, start from your brand, and check its own work before you see it.
+
+The site is plain HTML and CSS. Imagine HTML as the skeleton of a web page: what's on it and in what order. CSS is the clothes: colours, fonts, layout. You won't write either yourself. No framework means nothing to update, nothing to break, and [free hosting on GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
+
+## The 8 prompts
+
+### 01 · Set the ground rules
+
+Without rules, Claude moves fast and assumes you know what a terminal is. This prompt slows it down and keeps your private details out of a public repo.
+
+```
+I'm building my first website and I've never coded. Work with me like this, and save these rules as CLAUDE.md in this folder so they apply every session:
+- Plain English, short sentences. Explain why before how.
+- At the start of each session, ask me whether I want every command explained before you run it. One step at a time.
+- When I need to click, sign in or approve something, stop and tell me exactly what to do.
+- Build a static site: plain HTML and CSS. No framework, no build step.
+- Never ask me for passwords, API keys or tokens. If I paste one, tell me to change it.
+- Never invent text, numbers or reviews. Use my words, or a placeholder marked [YOUR TEXT].
+- Ask for a clear yes before you create a GitHub repo, publish, or change DNS.
+- The repo will be public. Before every commit, check for keys, phone numbers, private emails and postal addresses. Stop and ask if you find any.
+My brand file [FILE NAME, e.g. "brand.md"] is in this folder and private. Add it to .gitignore so it never gets uploaded, explain what .gitignore does, and show me how to check it worked. If it was already committed or pushed, tell me and help me take it off GitHub.
 ```
 
-```bash
-cd USERNAME.github.io
+### 02 · Plan from your brand
+
+Most first sites fail before the first line of code: nobody decided who the site is for or what a visitor should do. Switch to plan mode first, so Claude asks and plans but changes nothing. No brand file yet? Make one with Brand Guide 101 [link, added once it's public].
+
+```
+Read my brand file [FILE NAME] for who I am, my voice, my colours and my fonts.
+I want a personal website, [ONE PAGE OR SEVERAL PAGES]. It's for [WHO, e.g. "founders who need a GTM lead"], and the one thing they should do is [ACTION, e.g. "book a call"].
+Anything my brand file doesn't answer, ask me one question at a time: pages and sections, content I have (logo, photos, texts), tone.
+If what I describe needs logins, payments, a database or a shop, tell me plainly that a website builder fits better.
+Then plan, before any code: the sections and what goes in each, the files and folders and why, and milestones I can check one at a time. Save it as brief.md and wait for my yes.
 ```
 
-5. Copy your brand file into this folder. Public repo means anyone can read it. If your brand file is private, add its name to a file called `.gitignore` so it never gets uploaded.
+### 03 · Pick a reference and a direction
 
-## Step 2. Give Claude its rules
+Without a reference, Claude falls back on the default look. Find screenshots of a site you love on [Dribbble](https://dribbble.com), [httpster](https://httpster.net), [Awwwards](https://www.awwwards.com), [Land-book](https://land-book.com) or [Godly](https://godly.website), or a ready-made design prompt on [meez.design](https://meez.design), [websiteprompts.ai](https://websiteprompts.ai) or [motionsites.co](https://motionsites.co).
 
-Start Claude Code in the folder:
-
-```bash
-claude
+```
+My design reference: [SCREENSHOTS OR A DESIGN PROMPT, e.g. "two screenshots of a site I love"]. No reference? Offer me three style directions, one line each.
+Borrow the style only, never text, logos or images, and keep it plain HTML and CSS.
+Before any code, sum up the direction in one sentence (fonts, colours, layout, mood) and wait for my yes.
 ```
 
-Ask Claude to create a file called `CLAUDE.md`. Claude reads it at the start of every session, so it's where your standing rules go. Mine has two parts:
+### 04 · Lay the foundations
 
-```markdown
-# USERNAME.github.io
+Built without a plan, every colour change means hunting through files. Fonts loaded from Google send every visitor's IP address to Google, which privacy laws like the EU's GDPR frown on. And about 6 in 10 website visits come from a phone, so [MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Media_queries) and [web.dev](https://web.dev/responsive-web-design-basics/) recommend starting with the small screen.
 
-My one-page personal website, hosted free on GitHub Pages.
-
-## Safety rules — this repo is public
-1. Never write API keys, tokens or passwords into any file.
-2. No phone number anywhere.
-3. My postal address only goes in the legal pages, and only after I approve it.
-4. Before every commit, check the files against these rules. If anything breaks them, stop and tell me.
-
-## How to work with me
-- I'm a beginner. Explain every step like a beginner: the why before the how.
-- Explain each command before you run it.
+```
+Lay the foundations from brief.md and the design direction we agreed.
+1. Put colours, fonts, type sizes and spacing in one file as design tokens. Explain that changing a value there changes the whole site.
+2. Host my fonts [FONT NAMES] in this repo instead of loading them from Google. Check the licences allow it, keep only the weights I use, and trim the files.
+3. Build mobile-first: style for a phone screen first, then add styles for wider screens.
+4. Build the page structure, with [YOUR TEXT] wherever my text is missing.
+Then show me how to check that no request goes to Google.
 ```
 
-The second part matters most. It turns Claude from a builder into a teacher.
+### 05 · Build one section at a time
 
-**Stay in default mode.** In default mode, Claude asks before every file change and every command. It's slower, but you see everything it does and learn as you go.
+Ten changes in one message get half of them lost. One section, one check, one commit: if something breaks, you go back one step. Claude explains the options; the calls are yours. It's fine to rework the page halfway: I rebuilt mine into a new structure on day three.
 
-## Step 3. Plan before any code
-
-Switch to **plan mode** (the mode picker in the Claude app, or Shift+Tab in the terminal). In plan mode, Claude thinks and asks questions but changes nothing.
-
-Copy this prompt and fill in the capitals:
-
-```text
-I want to build a one-page personal website in plain HTML and CSS,
-hosted free on GitHub Pages. No JavaScript, no frameworks,
-no website builder, no dependencies.
-
-Read my brand file BRAND-FILE-NAME for who I am, my voice,
-my colours and my fonts.
-
-The website is for: WHO SHOULD VISIT AND WHAT THEY SHOULD DO.
-It should have these sections: SECTION 1, SECTION 2, SECTION 3.
-Websites I like, if any: LINKS OR "none".
-
-I'm a beginner. Before writing any code, make a plan:
-1. The page sections and what goes in each
-2. The files and folders you'll create, and why
-3. The design decisions I need to make (colours, fonts, layout),
-   with 2–3 options each and what you'd recommend
-4. Milestones I can check one at a time
-
-Ask me questions where you need my input.
+```
+Build and style one section per milestone, in the order of brief.md. After each one:
+1. Start a local preview and tell me which address to open. Show me how to see it at phone size in Chrome, and how to try a style live with Inspect.
+2. Wait for my changes. I'll give you one per message: a screenshot with the area circled, or a description. For design choices, give me 2–3 options with the trade-offs and your recommendation.
+3. When I say it's done, commit it with a short message and move to the next section.
+At the end, list the three design decisions I'm most likely to want to change.
 ```
 
-Answer Claude's questions, change the plan until it feels right, then approve it.
+### 06 · Add real content, then test phone and speed
 
-## Step 4. Build the foundations
+Placeholder text is the clearest sign a site is unfinished, and large photos make it slow. Lighthouse is Google's free check: it rates a page on speed, accessibility and how easy it is for search engines to read.
 
-The first milestone is the skeleton, not the looks: the page structure, the fonts and your design tokens. Design tokens are your colours, font sizes and spacing, saved once with a name, like `--colour-accent`. Change a token and the whole site changes with it.
-
-Two choices worth making here:
-- **Host the fonts yourself.** If the page loads fonts from Google, every visitor's IP address goes to Google. In the EU that's a privacy issue. Ask Claude to download the fonts into your repo and trim them to the characters you need.
-- **Keep it mobile-first.** Ask Claude to design for phones first, then widen for laptops. Most people will open your site on a phone.
-
-## Step 5. Build one section at a time
-
-Ask Claude to build and style one section per milestone: the top of the page first, then each section after it.
-
-After each milestone, look at it on your own computer. In the terminal:
-
-```bash
-python3 -m http.server
+```
+Replace every placeholder with my real content. My texts are [WHERE, e.g. "in texts.md"] and my photos are in the images folder.
+- Resize photos to the size they're shown at, compress any over 300KB, and load the ones further down the page only when a visitor scrolls to them.
+- Give every image a width, a height and alt text.
+- Read the page back and flag any filler or AI-sounding sentence.
+Then check the page at phone size: nothing sticks out sideways, body text is at least 16px, buttons are easy to tap, the menu works. Fix what fails.
+Finally, run Lighthouse in Chrome and explain the scores in plain words. Fix anything below 90.
 ```
 
-Open `http://localhost:8000` in your browser. That's your site, running only on your laptop. Press Ctrl+C in the terminal to stop it.
+### 07 · Add the finishing touches
 
-Happy with it? Ask Claude to commit. A commit is a saved version with a short note, so you can always go back. Then move on to the next milestone.
+These are the details visitors only notice when they're missing: a blank browser tab icon, an ugly link preview, a dead-end error page.
 
-To try a style live, right-click the page in Chrome, choose **Inspect** and change the CSS on the right. Nothing is saved, so play freely, then tell Claude what you want to keep.
+```
+Add a favicon, a link preview image (1200x630), a title and description per page, a 404 page with a link home, and a sitemap. Tick each off as you go.
+I'm based in [COUNTRY]. If I need a legal notice or privacy policy there, draft them (not legal advice). My postal address goes only there, after I approve it.
+Then write me a README.md: what's where, and how to change and republish the site.
+```
 
-## Step 6. Make the design calls
+### 08 · Publish and connect your domain
 
-This is where it gets hard if you're not a designer. Colours, fonts, spacing, layout: every choice is a first, and at the start you can't tell what matters.
+GitHub Pages hosts plain HTML sites for free. Serving the site from a `docs/` folder keeps your notes, README and brand file off the live site. No domain yet? Delete the last paragraph: the free `github.io` address works. I bought mine on [Cloudflare](https://www.cloudflare.com/products/registrar/), which sells domains at cost, with no markup and no discount deals: a .com is about $10–11 a year, and some other endings cost less. Check the current price before you buy.
 
-Ask Claude for options, not answers: "Give me three options for the headline font and explain the trade-offs." Claude explains, you decide. Your brand file keeps the choices consistent. It's fine to rework the page halfway. I rebuilt mine into a new structure on day three.
+```
+Publish my site on GitHub Pages.
+1. Move the site files into a docs/ folder, so only the website goes online.
+2. Ask for my yes, then create the GitHub repo [USERNAME].github.io, push the files and walk me through turning on Pages from the main branch and the /docs folder.
+3. Remind me the files are public, and that anything ever committed stays in the history.
+4. Give me the live link and check it: links, images, the phone layout, the finishing touches. Fix what fails.
+My domain is [DOMAIN, e.g. "janedoe.com"], bought at [COMPANY, e.g. "Cloudflare"]. Give me the exact DNS records for that company as a table (type, host, value), using GitHub's custom domain guide. Tell me what to do about the proxy setting if it's Cloudflare. Check the records once I've added them, then turn on HTTPS. Tell me it can take up to 24 hours.
+```
 
-## Step 7. Add the finishing pieces
+## How to use it
 
-Ask Claude for these, one at a time:
-- **Favicon:** the small icon in the browser tab.
-- **Link preview image:** the picture that shows when someone shares your link (1200×630 pixels).
-- **404 page:** what visitors see when a link is broken.
-- **Meta descriptions:** a one-line summary per page, for search engines.
-- **Legal pages:** in Germany and some other EU countries, a personal website needs a legal notice (Impressum) and a privacy policy. Claude can draft them. Check them yourself, and only put your address in after you've approved it.
+1. **Set up:** you need a Claude Pro or Max plan ([Claude Code comes with both](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan)), the Claude desktop app open on the Code tab, an empty folder, and a free [GitHub](https://github.com) account by prompt 08. Time: about a day if you move fast. I took three, because I read and approved every step. Then add Anthropic's [Frontend Design plugin](https://claude.com/marketplace/plugins/frontend-design), which makes Claude choose a design direction before it codes: type `/plugin install frontend-design@claude-plugins-official` and confirm. Screen looks different? Type `/plugin` and find it under Discover.
+2. **Stay in default mode,** where Claude asks before every file change and command. It's slower, but you see everything it does and learn as you go. Use plan mode for prompt 02.
+3. **Run the prompts in order,** one per message, and finish each before you paste the next. After prompt 08, open the live link on your own phone, scroll the whole page and tap every button. Send what breaks back to Claude with a screenshot.
+4. **Make it stick:**
+   - Always on: 01 → saved as CLAUDE.md, a note Claude reads at the start of every session in your site folder
+   - Per task: 02–08 → paste when you reach that step
 
-## Step 8. Publish with GitHub Pages
+## If it goes wrong
 
-1. Ask Claude to move the site files into a folder called `docs/`. This way, only the website goes online. Your README, CLAUDE.md and brand file stay in the repo but don't appear on the site.
-2. Ask Claude to commit and push. Pushing uploads your commits to GitHub.
-3. On GitHub, open your repo and go to **Settings → Pages**.
-4. Under **Source**, choose **Deploy from a branch**, then the branch `main` and the folder `/docs`. Click **Save**.
+**"I changed the site, but the live page still shows the old version"**
+```
+I changed [WHAT, e.g. "the headline"] and pushed, but the live site still shows the old version. Check that the push reached GitHub and that the Pages build finished. If both did, tell me how long to wait and how to hard-refresh my browser.
+```
 
-After a few minutes, your site is live at `https://USERNAME.github.io`.
+**"My push was rejected"**
+```
+My push was rejected. Explain in plain words what's on GitHub that I don't have on my laptop. Bring it in without losing my changes, then push again.
+```
 
-## Step 9. Connect your own domain
+**Anything else**
+```
+This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YOU GOT, e.g. "a long paragraph"]. Ask me one question at a time until you find the cause. Then give me the fixed prompt.
+```
 
-Skip this step if you're happy with the `github.io` address.
+## Next
 
-1. On GitHub, in **Settings → Pages → Custom domain**, type your domain (e.g. `YOURNAME.com`) and click **Save**. GitHub adds a file called `CNAME` to your repo. Before your next push, ask Claude to pull it in: "GitHub has a commit I don't have. Fetch and merge it."
-2. In Cloudflare, open your domain and go to **DNS → Records**. Add the records GitHub's [custom domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) lists: four `A` records for your main domain, and one `CNAME` record for `www` pointing to `USERNAME.github.io`. Set each record's proxy status to **DNS only** (grey cloud), so GitHub can set up the secure connection.
-3. Wait until GitHub shows the domain as working. That can take from minutes to a few hours.
-4. Tick **Enforce HTTPS**. Your site now has the padlock in the browser.
-
-Not sure what a record means? Paste the screen into Claude and ask.
-
-## Step 10. Check it, then keep going
-
-Run Google's **Lighthouse** check on your live site. It rates the page on speed, accessibility and how easy it is for search engines to read. In Chrome, right-click the page, choose **Inspect**, open the **Lighthouse** tab and click **Analyze page load**. Ask Claude to fix anything below 90. My site scores 99–100.
-
-To make changes later, open Claude Code in the folder, describe the change, check it locally, commit and push. It's live within about 10 minutes.
-
----
-
-## What I learned
-
-- **You can use AI to learn how to use AI.** Tell it you're a beginner, and it explains every step as it goes.
-- **The hard part is knowing what matters.** Claude explains the options, but the calls are yours.
-- **Plan first, then build in small steps.** One milestone, one check, one commit. If something breaks, you only go back one step.
+- Explore more use cases to set yourself up with AI: [GTM Library](https://github.com/sinematasayi/gtm-library)
+- Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com

@@ -12,4 +12,4 @@ I've worked through Anthropic's Claude courses, and this is where I put what I l
 |---|---|---|---|---|
 | How AI works | [Hallucination test](case-study-hallucination-test.md) | [LinkedIn post](post-hallucination-test.md) | [LinkedIn article](article-hallucination-test.md) | – |
 | Skills: teaching Claude your way of working | – | – | – | [How to install a Claude Code skill from GitHub](how-to-install-a-skill-from-github.md) |
-| Build your own website | – | [LinkedIn post (draft)](post-first-website.md) | – | [How to build your own website with Claude Code](how-to-build-your-own-website-with-claude-code.md) |
+| Build your own website | – | [LinkedIn post (draft)](post-first-website.md) | – | [8 prompts from empty folder to live website](how-to-build-your-own-website-with-claude-code.md) |
