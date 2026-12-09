@@ -55,5 +55,3 @@ Next, I'll build more skills along the process, for visual direction and editing
 - [write-case-study](../../skills/write-case-study/)
 
 ## One-page pitch
-
-## Post

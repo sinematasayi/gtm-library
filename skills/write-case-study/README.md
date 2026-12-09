@@ -7,7 +7,7 @@ Turns your build notes into a 3–4 minute case study in my format: the result u
 ## Install
 
 - **Claude (claude.ai or the desktop app):** download this folder, zip it, then upload the zip under Skills in Claude's settings.
-- **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [How to install a Claude Code skill from GitHub](https://github.com/sinematasayi/gtm-library/blob/main/use-cases/00-foundation/how-to-install-a-skill-from-github.md).
+- **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [4 steps that install any GitHub skill safely](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/03-install-a-skill-from-github.md).
 
 For a platform version, run [edit-draft-copy](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/edit-draft-copy) in adapt mode.
 

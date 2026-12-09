@@ -25,8 +25,9 @@ Life topics (finance, health, training) stay out of this repo.
 
 ## How case studies are written
 - A case study lives in its use-case folder's README.md, under "## Case study", when the use case is one build.
-- When a use case has several pieces (e.g. 00-foundation), each piece gets its own file: `case-study-<topic>.md`, `post-<topic>.md`, guides by their title. The README lists them in one "What's here" table: first column the theme, then Case study, Post, Guide, with "–" where a piece doesn't exist yet.
-- Every published platform copy is saved word for word, next to its case study.
+- When a use case has several reader-facing pieces (a case study and a guide, say), each gets its own file: `case-study-<topic>.md`, guides by their title. The README lists them in one "What's here" table: first column the theme, then Case study, Guide, with "–" where a piece doesn't exist yet.
+- Only what readers use lives here. Posts and other platform copies are saved in my private claude-coach repo, under `content/`.
+- Beginner guides (Set up, Work smarter) live in ai-with-sinem. Only GTM and GEO guides go here.
 - Write them with the write-case-study skill (skills/write-case-study/SKILL.md). Structure, length, readers and checks live there.
 
 ## Naming rules
