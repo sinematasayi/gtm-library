@@ -1,6 +1,6 @@
 # I tried to stump Claude with five questions
 
-Case study · Hallucination test, Nov 2026 · [The LinkedIn post](post-hallucination-test.md) · [The LinkedIn article](article-hallucination-test.md)
+Case study · Hallucination test, Nov 2026 · [The LinkedIn post](post-hallucination-test.md)
 
 I asked Claude five questions it couldn't know the answers to, to catch it making things up. It made up no numbers. It called my fake framework fake, and it asked which brand I meant instead of guessing. It slipped once, on the price of a software tool. Since then I trust AI less and check more, especially when my next step depends on the answer.
 
@@ -50,3 +50,5 @@ Fact-checking Claude taught me something else: two blogs quoted the same study a
 **What I'd do differently:** honestly, just trust AI less. Verify more. And think about where it's best to use it, and how.
 
 Next, I want to build a fact-check skill around citations.
+
+**Source:** Anthropic, [Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations)
