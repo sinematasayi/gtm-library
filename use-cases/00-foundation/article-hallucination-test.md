@@ -1,4 +1,4 @@
-# Article: Hallucination test — Nov 2026
+# Article: Hallucination test
 
 LinkedIn article version of the [case study](case-study-hallucination-test.md) · [The LinkedIn post](post-hallucination-test.md) · Link: [added once it's live]
 

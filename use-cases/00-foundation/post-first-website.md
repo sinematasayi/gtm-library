@@ -1,4 +1,4 @@
-# Post: My first website with Claude Code — Dec 2026 (draft)
+# Post: My first website with Claude Code (draft)
 
 **Guide:** [8 prompts from empty folder to live website](how-to-build-your-own-website-with-claude-code.md) · **Site:** [sinematasayi.com](https://sinematasayi.com) · **Code:** [sinematasayi.github.io on GitHub](https://github.com/sinematasayi/sinematasayi.github.io)
 
@@ -16,10 +16,10 @@ The hard part was knowing what matters. When you're not from the industry, you c
 
 The surprise: it was easier than I expected, and I had more say in the design than I thought I would. I didn't feed it lots of example sites. I knew roughly what I wanted and started from my own ideas.
 
-My takeaway: you can use AI to learn how to use AI. You do have to learn how to prompt it. Once you have, it guides you step by step and explains things as it goes. I gave it one standing instruction: explain like I'm a beginner, why before how.
+My takeaway: you can use AI to learn how to use AI. Prompt it well, and it guides you step by step and explains things as it goes. I gave it one standing instruction: explain like I'm a beginner, why before how.
 
-I've written up how I did it, step by step, so you can build your own. Link in the comments.
+I turned it into 8 prompts you can copy, from empty folder to live site. Link in the comments.
 
 ---
 
-**First comment:** How to build your own website with Claude Code, step by step: https://github.com/sinematasayi/gtm-library/blob/main/use-cases/00-foundation/how-to-build-your-own-website-with-claude-code.md The site is live at sinematasayi.com, and the full code is open on GitHub: https://github.com/sinematasayi/sinematasayi.github.io
+**First comment:** 8 prompts from empty folder to live website: https://github.com/sinematasayi/gtm-library/blob/main/use-cases/00-foundation/how-to-build-your-own-website-with-claude-code.md The site is live at sinematasayi.com, and the full code is open on GitHub: https://github.com/sinematasayi/sinematasayi.github.io

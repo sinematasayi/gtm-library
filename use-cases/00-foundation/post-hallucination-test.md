@@ -1,4 +1,4 @@
-# Post: Hallucination test — Nov 2026
+# Post: Hallucination test
 
 **Case study:** [I tried to stump Claude with five questions](case-study-hallucination-test.md) · **Article:** [LinkedIn version](article-hallucination-test.md)
 
