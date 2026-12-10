@@ -9,5 +9,3 @@
 | Theme | Case study | Guide |
 |---|---|---|
 | Building an AI content team | [I built my own AI content team. It took several rounds to get right.](case-study.md) | – |
-
-## One-page pitch

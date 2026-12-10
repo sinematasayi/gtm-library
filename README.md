@@ -6,9 +6,8 @@ I'm building a GTM and GEO business in public. GEO (generative engine optimizati
 
 Each use case ships:
 - a **case study** (problem → build → result → lesson)
-- a **skill or plugin** others can install
-- a **one-page pitch**
-- a **LinkedIn post** about what I learned
+- a **guide** or a **skill or plugin** others can use
+- **posts** about what I learned, on LinkedIn and other platforms
 
 ## Use cases
 

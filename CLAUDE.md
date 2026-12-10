@@ -5,7 +5,7 @@ My public portfolio of GTM engineering use cases: case studies, skills, plugins,
 ## Who I am
 - GTM Lead in high-growth tech businesses, across marketing and sales, B2B and D2C.
 - Mission: automate my own GTM job, then package it for brands that can't afford a GTM team.
-- This repo is my public build log. Use cases grow as I go; each ships as a case study, a skill or plugin, a pitch and a post.
+- This repo is my public build log. Use cases grow as I go; each ships as a case study, a guide or a skill/plugin, and posts for other platforms when I need them. No one-page pitches.
 - Voice: plain English, first person, short sentences. Show the work and the results, no hype.
 
 ## Who this repo is for
