@@ -45,4 +45,3 @@ Contact me at hello@sinematasayi.com or [www.sinematasayi.com](https://www.sinem
 - `skills/`: Claude skills built along the way
 - `plugins/`: bundles of skills others can install
 - `digital-products/`: small products built from the use cases
-- `decks/`: pitch decks and one-pagers

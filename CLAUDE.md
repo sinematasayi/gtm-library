@@ -1,6 +1,6 @@
 # GTM Library
 
-My public portfolio of GTM engineering use cases: case studies, skills, plugins, digital products and decks.
+My public portfolio of GTM engineering use cases: case studies, guides, skills, plugins and digital products.
 
 ## Who I am
 - GTM Lead in high-growth tech businesses, across marketing and sales, B2B and D2C.
