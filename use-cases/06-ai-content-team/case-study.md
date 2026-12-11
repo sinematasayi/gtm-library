@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # I built my own AI content team. It took several rounds to get right.
 
 My AI content team is a set of Claude skills. Together they take a raw idea to a publish-ready piece in my voice. I didn't get there in one go. My first set worked for my first pieces. Then I needed more, kept adding skills, and at one point had so many that I lost the overview. It took several rounds to reach a team I actually use: every skill has one task, the skills share one set of rules, and each step hands over something specific to the next.
