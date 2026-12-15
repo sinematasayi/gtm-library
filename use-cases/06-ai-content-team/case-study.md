@@ -2,6 +2,8 @@
 type: case study
 status: approved
 piece: ai-content-team
+for: people in marketing or GTM, not technical, who want to build their own AI content team
+purpose: show how the build really went, so you plan the process and the handoffs before you write a skill
 last_updated: 2026-12-15
 ---
 
@@ -31,7 +33,7 @@ I wanted to automate as much as possible, so I standardized the skills. A skill 
 
 Then there's quality control. Whoever wrote a piece is a poor judge of it, and that includes Claude. So a second Claude that didn't write the piece checks it against my brand and the facts. In Claude Code this is called a [subagent](https://code.claude.com/docs/en/sub-agents): a separate Claude with its own instructions. Mine can't change the piece. It only reports what's wrong. So there's a clear separation of roles.
 
-I'm testing all the skills I build. Admittedly, not all of them have had their turn yet. Each one gets a real piece and a row in a test log: what went wrong, and which file gets the fix. The log finds new problems. Evals make sure the fixed ones stay fixed. An eval is a fixed exam for one skill, with the same inputs and the same yes/no checks every time.
+I'm testing all the skills I build. Admittedly, not all of them have had their turn yet. Each one gets a real piece and a row in a test log: what went wrong, and which file gets the fix.
 
 **After.** The team serves my purposes better now. It has fewer skills where I could consolidate, and very specific ones where I need them, so I can work more directly with AI.
 
@@ -39,26 +41,28 @@ I'm testing all the skills I build. Admittedly, not all of them have had their t
 
 ## Build your own
 
-**Copy it.** Start in [plan mode](https://code.claude.com/docs/en/permission-modes), where Claude writes a plan and waits for your OK before it edits your files:
+This is the prompt I'd start with. Claude interviews you about how you work today, and only then suggests skills. Use it in Claude Code, a version of Claude that works with the files on your computer. Switch on [plan mode](https://code.claude.com/docs/en/permission-modes), where Claude writes a plan and waits for your OK before it edits your files:
 
 ```
-Stay in plan mode. Before we build anything, help me map my content process:
-1. The steps, in order, and what each one is for.
-2. For each step: what goes in, what comes out, and what good looks like before it moves on.
-3. One skill per job. If two skills would share a job, merge them. If a job is only a question or two, put it in a shared checklist.
-4. The folder structure: skills, shared rules, templates, platform files, tests. Show it to me before you create any file.
-Ask me one question at a time.
+I want to plan my own AI content team: a set of Claude skills that each do one job.
+Stay in plan mode and don't create any files yet.
+
+First, interview me about how I make content today. Ask me one question at a time. Find out:
+- what I make, and for which platforms
+- every step, from the first idea to the finished piece
+- where I lose the most time
+- which steps I want to keep doing myself
+
+Then show me my process as a list of steps.
+For each step: what goes in, what comes out, and what good looks like before it moves on.
+Wait for my OK.
+
+Only then suggest the skills. One skill per job, and as few as possible.
+If two skills would share a job, merge them.
+Show me the folder structure too, and wait for my OK before you create anything.
 ```
 
-You can also have a second Claude check your work today. Open a new chat, add your draft and the notes it came from, and paste this:
-
-```
-You didn't write this piece. Check it, don't edit it.
-List every claim. For each one, tell me if it's in my notes or backed by a link that says the same thing. If it's neither, it fails.
-Answer pass, fail or can't tell, and quote the exact line. If you couldn't check a claim, say so.
-```
-
-**Maintain it.** Keep a test log with one row per real piece. Fix each problem in the one file it belongs to, never in every skill. Then turn the fix into a yes/no check you can run again.
+If you'd rather use skills than build them, I've shared [some of mine](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills). It's an earlier set than the team you just read about. Each skill comes with its own install steps.
 
 ## Lesson
 
