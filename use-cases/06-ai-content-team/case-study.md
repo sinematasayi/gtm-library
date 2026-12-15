@@ -1,5 +1,8 @@
 ---
+type: case study
 status: approved
+piece: ai-content-team
+last_updated: 2026-12-10
 ---
 
 # I built my own AI content team. It took several rounds to get right.
