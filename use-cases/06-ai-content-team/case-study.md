@@ -2,58 +2,66 @@
 type: case study
 status: approved
 piece: ai-content-team
-last_updated: 2026-12-10
+last_updated: 2026-12-15
 ---
 
 # I built my own AI content team. It took several rounds to get right.
 
-My AI content team is a set of Claude skills. Together they take a raw idea to a publish-ready piece in my voice. I didn't get there in one go. My first set worked for my first pieces. Then I needed more, kept adding skills, and at one point had so many that I lost the overview. It took several rounds to reach a team I actually use: every skill has one task, the skills share one set of rules, and each step hands over something specific to the next.
+My AI content team is a set of Claude skills. Together they take a raw idea to a publish-ready piece in my voice. I didn't get there in one go. My first set worked for my first pieces. Then I needed more, kept adding skills, and at one point had so many that I lost the overview. Now every skill has one task and one role, just like an employee would. Each skill hands over something specific to the next step, and a second Claude (aka the magic "subagent") checks the work before I see and review it.
 
-If you're about to build your own, this is what I'd plan before writing a single skill.
+If you're about to build your own, this is what I'd plan before writing a single skill. Take this from a friend.
 
-**Key enabler:** defining the handshakes. What does good look like at the end of one step? When do you pass it on, and what exactly do you pass on?
+**Key enabler:** Clearly define your handshakes along the process. What does good look like at the end of one step? When do you pass it on, and what exactly do you pass on?
 
 ## Context
 
-**Problem.** Before any skills, one idea could take me 3 to 5 hours: structuring my unstructured thoughts, matching them to my content pillars, drafting the copy and planning when to post it. I started with an idea, before planning it strategically. My first set was four skills, grouped by creative stage: one for sorting raw ideas, one for editing my drafts, one for guides and one for case studies. Then I realized I had more needs than they covered. Each new need became another skill, and some of them did half of another skill's job. The back-and-forth cost me a lot of time, and I lost the overview.
+**Problem.** Before I used any skills, one idea could take me 3 to 5 hours: structuring my unstructured thoughts, matching them to my content pillars, drafting the copy and planning when to post it. My first set was two simple skills: one for sorting raw ideas, one for editing my drafts. Then I realized I had more needs than they covered. Each new need became another skill, and some of them did half of another skill's job.
 
-**Build.** A skill is a short instruction file (`SKILL.md`) that teaches Claude one job. It loads only when that job comes up. When I realized the skills couldn't do the job I needed, I stepped back and designed the whole process from scratch. I spent over two days planning it in claude.ai before changing any skill. The skills now sit in three steps.
+What annoyed me most was the going back and forth. Whenever I changed something that other files depended on, I needed a good overview to make sure the change was reflected in everything else that referenced it.
 
-First, I decide what an idea should become. idea-check reads my raw note and answers in one line: why I'm making it, where it goes, what kind of piece it is, whether I write it or Claude does, and which skill comes next. It never writes the piece itself. If I need to know more first, research finds 5 to 8 sources and gives me a short brief, still without writing any copy.
+**Build.** A skill is a short instruction file (`SKILL.md`) that teaches Claude one job. It loads only when that job comes up. When I realized the skills couldn't do the job I needed, I stepped back and spent over two days planning the whole process before changing any of them.
 
-Then I create. There's one skill per kind of piece: create-guide for guides, create-case-study for case studies like this one, and create-copy for everything else, from posts to emails. When I've written something myself, edit tidies it up and leaves it mine.
+I decided on task-based skills. They are indeed like employees: each one is named after its task. For example, create-guide is my guide writer, create-case-study writes case studies like this one, and create-copy is the copywriter for everything else. When I've written something myself, copy-editing is my personal editor. It gets the piece ready to publish and leaves it mine.
 
-Last, I finish. Once a piece is done, create-copy turns it into a version for another platform. It always starts from the finished piece, so the versions never drift apart.
+Before anyone writes, there's the idea. I send a voice note, and save-idea turns it into a short note on a Notion board, which also holds my posting schedule. The note says where the idea fits and keeps my raw words underneath, so the next skill knows what I meant before it writes a word. That's the first handshake. Whenever I need facts first, research finds sources and gives me a brief. Once a piece is done, create-copy turns it into versions for other platforms, always from the finished piece, so they never drift apart.
 
-The one line from idea-check is the clearest handshake in the system. The next skill knows what it's making, for whom and where, before it writes a word.
+And then... it had to change again. Changes really only occur as you evolve, because your ideas and the process evolve. You want to improve the process and make things faster, and the more you apply it, the more you learn how to optimize and lean your processes. That's why the planning is so important. But I got to understand that no matter how much you plan, there will always be a part you didn't anticipate once you start using your skills heavily. That's why you need a setup that is modular, so you can change things. And that's why I chose to do the skills by task, and not by platform.
 
-Everything that isn't an instruction or a step moved out of the skills into shared files. My brand file holds my voice and who I write for, so the skills only hold the method. That split is what makes them shareable: someone else can swap in their own brand file. A checklist (`checks.md`) is what every skill runs before it hands anything over: nothing invented, no private details, my voice. And a template per type of piece (guide, case study, post, essay, script) says what good looks like. When a rule changes, I change it in one place.
+I wanted to automate as much as possible, so I standardized the skills. A skill holds its method and nothing else. The references sit outside: my voice is in a brand file, the rules are in a checklist, and a template says what good looks like for each content type. When a rule changes, I change it in one place.
 
-Along the way I retired five skills. I also dropped a skill for adapting pieces to other platforms before I'd built it, because create-copy could already do that from the master copy. This is what I call leaning out my process.
+Then there's quality control. Whoever wrote a piece is a poor judge of it, and that includes Claude. So a second Claude that didn't write the piece checks it against my brand and the facts. In Claude Code this is called a [subagent](https://code.claude.com/docs/en/sub-agents): a separate Claude with its own instructions. Mine can't change the piece. It only reports what's wrong. So there's a clear separation of roles.
 
-Then I started testing. Every skill gets one real piece, start to finish, and one row in a test log: what went wrong, and which file gets the fix. The first test was a case study. The first draft sounded curated, because the skill took its tone from a polished example and smoothed out my answers. The fix went into the brand file (my own writing as voice samples), the checklist and the case study template. The second test was a LinkedIn post. It put a copy-paste prompt into the post, which made it too long, so the LinkedIn file now says what goes into a post, what a good structure looks like and what stays in the case study.
+I'm testing all the skills I build. Admittedly, not all of them have had their turn yet. Each one gets a real piece and a row in a test log: what went wrong, and which file gets the fix. The log finds new problems. Evals make sure the fixed ones stay fixed. An eval is a fixed exam for one skill, with the same inputs and the same yes/no checks every time.
 
-**After.** The team serves my purposes better now. It has fewer skills where I could consolidate, and very specific ones where I need them, so I can work more directly with AI. In the first two tests nothing was made up, and I rewrote some lines by hand to make the first examples fully mine. Result: pending on time per piece, which I'll measure once every skill has passed its test.
+**After.** The team serves my purposes better now. It has fewer skills where I could consolidate, and very specific ones where I need them, so I can work more directly with AI.
+
+**Result:** First case studies and guide written and published within a matter of days. The evals are still pending.
 
 ## Build your own
 
-**Copy it.** Start in plan mode, before any skill exists:
+**Copy it.** Start in [plan mode](https://code.claude.com/docs/en/permission-modes), where Claude writes a plan and waits for your OK before it edits your files:
 
 ```
 Stay in plan mode. Before we build anything, help me map my content process:
 1. The steps, in order, and what each one is for.
 2. For each step: what goes in, what comes out, and what good looks like before it moves on.
-3. One skill per job. If two skills would share a job, merge them.
-4. The folder structure: skills, shared rules, templates. Show it to me before you create any file.
+3. One skill per job. If two skills would share a job, merge them. If a job is only a question or two, put it in a shared checklist.
+4. The folder structure: skills, shared rules, templates, platform files, tests. Show it to me before you create any file.
 Ask me one question at a time.
 ```
 
-**Maintain it.** Keep a test log. One row per real piece: what went wrong, and which file gets the fix. Then fix it in that one file, never in every skill.
+You can also have a second Claude check your work today. Open a new chat, add your draft and the notes it came from, and paste this:
+
+```
+You didn't write this piece. Check it, don't edit it.
+List every claim. For each one, tell me if it's in my notes or backed by a link that says the same thing. If it's neither, it fails.
+Answer pass, fail or can't tell, and quote the exact line. If you couldn't check a claim, say so.
+```
+
+**Maintain it.** Keep a test log with one row per real piece. Fix each problem in the one file it belongs to, never in every skill. Then turn the fix into a yes/no check you can run again.
 
 ## Lesson
 
 **What I learned:** be clear on what you're building, why you're building it and how you'll use it day to day. Less is more. Don't over-engineer it with skills you won't use. Too many skills confuse the AI, which may pick the wrong one, and they confuse you too. In the end, you'll only use what's easy to use. Setting everything up can be cumbersome, especially around a complex process. And I don't think we talk enough about hygiene: going back to our skills and Claude files as often as we should, so they evolve as our needs and projects evolve. So whatever I put out has to be as standardized as possible, and as detailed as possible. Finding that trade-off isn't easy, and I'm still learning as I go.
 
 **What I'd do differently:** align on the folder structure in plan mode before executing anything. Lay out the process first and define the handshakes from one step to the next. Be very specific about what good looks like, when you pass it on and what you pass on.
-
-Next, I'm testing every skill on a real piece, starting with this case study.
