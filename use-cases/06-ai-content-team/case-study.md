@@ -35,7 +35,7 @@ I'm testing all the skills I build. Admittedly, not all of them have had their t
 
 **After.** The team serves my purposes better now. It has fewer skills where I could consolidate, and very specific ones where I need them, so I can work more directly with AI.
 
-**Result:** First case studies and guide written and published within a matter of days. The evals are still pending.
+**Result:** First case studies and guide written and published within a matter of days.
 
 ## Build your own
 
