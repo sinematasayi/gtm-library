@@ -15,12 +15,13 @@ The list grows and changes as I build.
 
 | # | Use case | What it does | Status |
 |---|---|---|---|
-| 01 | [GTM Hub](use-cases/01-gtm-hub/) | One company-context file every skill reads from | not started |
+| 01 | [GTM Hub](use-cases/01-gtm-hub/) | One company-context file every skill reads from | in progress |
 | 02 | [GEO audit & AI visibility](use-cases/02-geo-audit-ai-visibility/) | What AI says about a brand, and a 90-day plan to fix it | not started |
 | 03 | [AI-search battlecard](use-cases/03-ai-search-battlecard/) | What AI tells buyers about you vs. competitors, turned into talk tracks | not started |
 | 04 | [Sales enablement](use-cases/04-sales-enablement/) | Battlecards turned into talk tracks, objection handling and onboarding | not started |
-| 05 | [Outbound agent](use-cases/05-outbound-agent/) | Find accounts, spot signals, draft personal outreach | not started |
+| 05 | [Outbound agent](use-cases/05-outbound-agent/) | Spot signals and draft personal outreach for qualified leads | not started |
 | 06 | [AI content team](use-cases/06-ai-content-team/) | A team of Claude skills that takes an idea from a messy note to publish-ready copy, in your voice | built |
+| 07 | [ICP scoring & lead gen](use-cases/07-icp-scoring-lead-gen/) | Score leads against your ICP, qualify them and build pipeline from LinkedIn post engagers | not started |
 
 Sneak peek into what's to come (feel free to let me know if you'd want to see something specific): conversion pages, AI ads, conversational marketing, GEO off-site, SEO data, attribution, automation backbone.
 
@@ -29,7 +30,7 @@ Sneak peek into what's to come (feel free to let me know if you'd want to see so
 | Plugin | Contains | Value for you | Status |
 |---|---|---|---|
 | GEO → sales kit | GEO audit + AI-search battlecard (+ enablement in v2) | See what AI tells your buyers about you and your competitors, fix the gaps, and give sales the talk tracks to win those conversations | not started |
-| Pipeline kit | ICP step + outbound agent | Know which accounts to go after and why now, then reach them with personal outreach, without a full SDR team | not started |
+| Pipeline kit | ICP scoring & lead gen + outbound agent | Know which accounts to go after and why now, then reach them with personal outreach, without a full SDR team | not started |
 
 ## Free tool & services
 
