@@ -2,7 +2,7 @@
 
 A hands-on library of GTM (go-to-market) engineering use cases, built with Claude Code.
 
-I'm building a GTM and GEO business in public. GEO (generative engine optimization) is how a brand gets found and recommended by search engines in the era of AI (e.g. ChatGPT, Perplexity, Gemini and Claude). The GTM use cases turn that visibility into tangible business results (e.g. pipeline).
+This is where I teach the GTM and GEO workflows I build. GEO (generative engine optimization) is how a brand gets found and recommended by search engines in the era of AI (e.g. ChatGPT, Perplexity, Gemini and Claude). The GTM use cases turn that visibility into tangible business results (e.g. pipeline).
 
 Each use case ships:
 - a **case study** (problem → build → result → lesson)
