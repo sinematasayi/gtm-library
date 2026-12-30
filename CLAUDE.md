@@ -38,4 +38,6 @@ Life topics (finance, health, training) stay out of this repo.
 - Commit messages: short, present tense, says what changed, e.g. `Add case study for ICP scoring`.
 
 ## Repo map
-See README.md.
+See README.md. Keep it current in the same commit:
+- A use case moves from "Coming up" to "Open now" once readers can open something, with links to each piece.
+- New skills go in `skills/README.md` and new plugins in `plugins/README.md`, not in the main README.
