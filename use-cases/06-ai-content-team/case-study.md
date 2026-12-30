@@ -62,7 +62,7 @@ If two skills would share a job, merge them.
 Show me the folder structure too, and wait for my OK before you create anything.
 ```
 
-If you'd rather use skills than build them, I've shared [some of mine](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills). It's an earlier set than the team you just read about. Each skill comes with its own install steps.
+If you'd rather use skills than build them, I've shared [my content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). Each skill comes with its own install steps.
 
 ## Lesson
 

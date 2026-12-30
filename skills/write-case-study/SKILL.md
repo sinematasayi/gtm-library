@@ -1,6 +1,6 @@
 ---
 name: write-case-study
-description: Turn raw material in any form (voice-to-text dump, messy notes, build notes) into a case study about a GTM or AI build, structured as BLUF, context (problem, build, after), optional how to expand, and lesson. Platform-agnostic; a platform version comes after, with edit-draft-copy. Use whenever you ask for a case study or a write-up of a build or its results, even from a voice note.
+description: Turn raw material in any form (voice-to-text dump, messy notes, build notes) into a case study about a GTM or AI build, structured as BLUF, context (problem, build, after), optional how to expand, and lesson. Platform-agnostic; a platform version comes after, with create-copy. Use whenever you ask for a case study or a write-up of a build or its results, even from a voice note.
 ---
 
 # Write a case study
@@ -21,7 +21,7 @@ Turn build notes into a 3–4 minute case study a non-technical reader can follo
 4. **Draft** to the structure below.
 5. **Check** against the list at the end. Fix what fails.
 6. **Save.** If the project says where case studies go (for example a use case's README.md under `## Case study`), put it there. Otherwise ask. Show the draft before overwriting an existing case study.
-7. **Offer a platform version:** "Want a LinkedIn, Instagram or Substack version? Run [edit-draft-copy](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/edit-draft-copy) in adapt mode with this case study."
+7. **Offer a platform version:** "Want a LinkedIn, Instagram or Substack version? Run [create-copy](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/create-copy) with this case study."
 
 ## Structure
 

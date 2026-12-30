@@ -9,8 +9,8 @@ Turns your build notes into a 3–4 minute case study in my format: the result u
 - **Claude (claude.ai or the desktop app):** download this folder, zip it, then upload the zip under Skills in Claude's settings.
 - **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [4 steps that install any GitHub skill safely](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md).
 
-For a platform version, run [edit-draft-copy](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/edit-draft-copy) in adapt mode.
+For a platform version, use [create-copy](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills/create-copy) with your finished case study.
 
-Part of my content system: [which skill when](https://github.com/sinematasayi/ai-with-sinem/tree/main/skills#my-content-system).
+For all my content skills, see the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins).
 
 Shipped 2026-12-03.
